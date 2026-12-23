@@ -1,1 +1,0 @@
-ini file geo.py
